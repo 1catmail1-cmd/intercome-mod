@@ -102,7 +102,7 @@ public class IntercomMenu extends AbstractContainerMenu {
             blank.shrink(1);
             if (!player.getInventory().add(fob) && player.level() instanceof net.minecraft.server.level.ServerLevel sl) player.spawnAtLocation(sl, fob);
     }
-
+}
     @Override
     public void broadcastChanges() {
         if (panel != null) {
