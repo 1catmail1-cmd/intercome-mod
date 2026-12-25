@@ -100,7 +100,7 @@ public class IntercomMenu extends AbstractContainerMenu {
             keySlot.setItem(0, fob);
         } else {
             blank.shrink(1);
-            if (!player.getInventory().add(fob)) player.drop(fob, false);
+            if (!player.getInventory().add(fob)) player.spawnAtLocation(fob);
         }
     }
 
