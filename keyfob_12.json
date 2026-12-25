@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "intercom:item/keyfob_12"
+  "model": {
+    "type": "minecraft:model",
+    "model": "intercom:item/keyfob_12"
   }
 }

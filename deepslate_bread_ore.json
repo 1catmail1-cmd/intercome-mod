@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "intercom:block/deepslate_bread_ore"
+  "variants": {
+    "": {
+      "model": "intercom:block/deepslate_bread_ore"
+    }
   }
 }

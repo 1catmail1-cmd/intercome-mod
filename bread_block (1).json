@@ -1,15 +1,6 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "BBB",
-    "BBB",
-    "BBB"
-  ],
-  "key": {
-    "B": "minecraft:bread"
-  },
-  "result": {
-    "id": "intercom:bread_block",
-    "count": 1
+  "model": {
+    "type": "minecraft:model",
+    "model": "intercom:block/bread_block"
   }
 }

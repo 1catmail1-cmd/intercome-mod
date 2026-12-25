@@ -1,14 +1,68 @@
 {
-  "type": "minecraft:block",
-  "pools": [
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "intercom:intercom_panel"
-        }
-      ]
+  "variants": {
+    "display=idle,facing=north": {
+      "model": "intercom:block/panel_idle",
+      "y": 0
+    },
+    "display=idle,facing=east": {
+      "model": "intercom:block/panel_idle",
+      "y": 90
+    },
+    "display=idle,facing=south": {
+      "model": "intercom:block/panel_idle",
+      "y": 180
+    },
+    "display=idle,facing=west": {
+      "model": "intercom:block/panel_idle",
+      "y": 270
+    },
+    "display=open,facing=north": {
+      "model": "intercom:block/panel_open",
+      "y": 0
+    },
+    "display=open,facing=east": {
+      "model": "intercom:block/panel_open",
+      "y": 90
+    },
+    "display=open,facing=south": {
+      "model": "intercom:block/panel_open",
+      "y": 180
+    },
+    "display=open,facing=west": {
+      "model": "intercom:block/panel_open",
+      "y": 270
+    },
+    "display=err,facing=north": {
+      "model": "intercom:block/panel_err",
+      "y": 0
+    },
+    "display=err,facing=east": {
+      "model": "intercom:block/panel_err",
+      "y": 90
+    },
+    "display=err,facing=south": {
+      "model": "intercom:block/panel_err",
+      "y": 180
+    },
+    "display=err,facing=west": {
+      "model": "intercom:block/panel_err",
+      "y": 270
+    },
+    "display=wait,facing=north": {
+      "model": "intercom:block/panel_wait",
+      "y": 0
+    },
+    "display=wait,facing=east": {
+      "model": "intercom:block/panel_wait",
+      "y": 90
+    },
+    "display=wait,facing=south": {
+      "model": "intercom:block/panel_wait",
+      "y": 180
+    },
+    "display=wait,facing=west": {
+      "model": "intercom:block/panel_wait",
+      "y": 270
     }
-  ]
+  }
 }

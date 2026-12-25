@@ -1,41 +1,100 @@
 {
-  "parent": "minecraft:block/block",
-  "textures": {
-    "particle": "intercom:block/exit_button",
-    "t": "intercom:block/exit_button"
-  },
-  "elements": [
-    {
-      "from": [
-        5,
-        6,
-        14
-      ],
-      "to": [
-        11,
-        12,
-        16
-      ],
-      "faces": {
-        "north": {
-          "texture": "#t"
-        },
-        "south": {
-          "texture": "#t"
-        },
-        "east": {
-          "texture": "#t"
-        },
-        "west": {
-          "texture": "#t"
-        },
-        "up": {
-          "texture": "#t"
-        },
-        "down": {
-          "texture": "#t"
-        }
-      }
+  "variants": {
+    "facing=north,timer=0": {
+      "model": "intercom:block/exit_button",
+      "y": 0
+    },
+    "facing=east,timer=0": {
+      "model": "intercom:block/exit_button",
+      "y": 90
+    },
+    "facing=south,timer=0": {
+      "model": "intercom:block/exit_button",
+      "y": 180
+    },
+    "facing=west,timer=0": {
+      "model": "intercom:block/exit_button",
+      "y": 270
+    },
+    "facing=north,timer=1": {
+      "model": "intercom:block/exit_button",
+      "y": 0
+    },
+    "facing=east,timer=1": {
+      "model": "intercom:block/exit_button",
+      "y": 90
+    },
+    "facing=south,timer=1": {
+      "model": "intercom:block/exit_button",
+      "y": 180
+    },
+    "facing=west,timer=1": {
+      "model": "intercom:block/exit_button",
+      "y": 270
+    },
+    "facing=north,timer=2": {
+      "model": "intercom:block/exit_button",
+      "y": 0
+    },
+    "facing=east,timer=2": {
+      "model": "intercom:block/exit_button",
+      "y": 90
+    },
+    "facing=south,timer=2": {
+      "model": "intercom:block/exit_button",
+      "y": 180
+    },
+    "facing=west,timer=2": {
+      "model": "intercom:block/exit_button",
+      "y": 270
+    },
+    "facing=north,timer=3": {
+      "model": "intercom:block/exit_button",
+      "y": 0
+    },
+    "facing=east,timer=3": {
+      "model": "intercom:block/exit_button",
+      "y": 90
+    },
+    "facing=south,timer=3": {
+      "model": "intercom:block/exit_button",
+      "y": 180
+    },
+    "facing=west,timer=3": {
+      "model": "intercom:block/exit_button",
+      "y": 270
+    },
+    "facing=north,timer=4": {
+      "model": "intercom:block/exit_button",
+      "y": 0
+    },
+    "facing=east,timer=4": {
+      "model": "intercom:block/exit_button",
+      "y": 90
+    },
+    "facing=south,timer=4": {
+      "model": "intercom:block/exit_button",
+      "y": 180
+    },
+    "facing=west,timer=4": {
+      "model": "intercom:block/exit_button",
+      "y": 270
+    },
+    "facing=north,timer=5": {
+      "model": "intercom:block/exit_button",
+      "y": 0
+    },
+    "facing=east,timer=5": {
+      "model": "intercom:block/exit_button",
+      "y": 90
+    },
+    "facing=south,timer=5": {
+      "model": "intercom:block/exit_button",
+      "y": 180
+    },
+    "facing=west,timer=5": {
+      "model": "intercom:block/exit_button",
+      "y": 270
     }
-  ]
+  }
 }
