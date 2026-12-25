@@ -23,6 +23,11 @@ jobs:
         with:
           gradle-version: '9.8.0'
 
+      - name: Unpack v2 sources
+        run: |
+          rm -rf src
+          unzip -o intercom-mod-v2.zip
+
       - name: Build with Gradle
         run: gradle build
 
