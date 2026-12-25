@@ -1,20 +1,8 @@
 {
-  "type": "minecraft:block",
-  "pools": [
-    {
-      "rolls": 1.0,
-      "bonus_rolls": 0.0,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "intercom:bread_block"
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        }
-      ]
-    }
-  ]
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "intercom:block/bread_block_top",
+    "bottom": "intercom:block/bread_block_bottom",
+    "side": "intercom:block/bread_block_side"
+  }
 }

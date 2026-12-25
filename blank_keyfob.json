@@ -1,14 +1,6 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "minecraft:iron_nugget",
-    "minecraft:copper_ingot",
-    [
-      "minecraft:paper",
-      "minecraft:leather"
-    ]
-  ],
-  "result": {
-    "id": "intercom:blank_keyfob"
+  "model": {
+    "type": "minecraft:model",
+    "model": "intercom:item/blank_keyfob"
   }
 }

@@ -1,7 +1,6 @@
 {
-  "variants": {
-    "": {
-      "model": "intercom:block/bread_ore"
-    }
+  "model": {
+    "type": "minecraft:model",
+    "model": "intercom:block/bread_ore"
   }
 }

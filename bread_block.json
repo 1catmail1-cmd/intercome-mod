@@ -1,7 +1,6 @@
 {
-  "variants": {
-    "": {
-      "model": "intercom:block/bread_block"
-    }
+  "model": {
+    "type": "minecraft:model",
+    "model": "intercom:block/bread_block"
   }
 }
