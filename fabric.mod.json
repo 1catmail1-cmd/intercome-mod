@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "intercom",
+  "version": "2.0.0",
+  "name": "Intercom",
+  "description": "Apartment intercom panel, heavy entrance door, colored RFID keyfobs, realistic sounds, exit button timer, bread ore and bread block.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.intercom.IntercomMod"
+    ],
+    "client": [
+      "com.intercom.client.IntercomClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

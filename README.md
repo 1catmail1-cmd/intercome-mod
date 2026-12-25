@@ -1,11 +1,21 @@
-# Intercom Mod (Fabric, Minecraft 26.4.1, Java 25)
+# Intercom Mod v2 (Minecraft 26.4.1 / Fabric / Java 25)
 
-Build: `gradle wrapper --gradle-version 9.8.0` once, then `./gradlew build` (jar in `build/libs`).
-Test: `./gradlew runClient`.
+Обновление мода на подъездный домофон с реалистичными звуками, подъездной дверью, цветными ключами и хлебной рудой.
 
-- Right-click the panel: keypad. Codes: owner PIN, `*100#7272` (service), `*41#1410` (settings).
-- C/* types `*` on an empty display, otherwise clears. B/# types `#` in a `*` code, otherwise deletes.
-- Set PIN: type 4 digits, press "Set PIN". In settings mode 4 digits are not auto-submitted; press Call.
-- Program: put a Blank Keyfob in the slot, press "New key".
-- Keyfob: right-click the panel with it, or put it in the slot.
-- Exit button: on the inside of the same door.
+## Что добавлено / изменено в v2
+- **10 реалистичных звуков домофона** (`assets/intercom/sounds/*.ogg`): `beep`, `open`, `exit_btn`, `tick`, `lock`, `error`, `alarm`, `call`, `admin`, `wipe`. Можно заменить любыми своими `.ogg` (mono, 44.1 kHz, Vorbis) с теми же именами.
+- **Админ-панель строго по коду `*41#1410`**, даже для владельца панели; открывается **слева** от основного окна и не перекрывает интерфейс.
+- **Локализация**: русский (`ru_ru.json`) и английский (`en_us.json`).
+- **Подъездная дверь (`intercom:entrance_door`)**: крафтится из 9 железных дверей (`3×3`). Взрывоустойчива (`1200`), ломается незеритовой киркой с Эффективностью V около **30 секунд** (`hardness = 700`).
+- **Цветные ключи**: каждый домофон выдаёт ключи уникального цвета (16 вариантов) и добавляет ID двери `#XXXX` в описание предмета. Копирование через рецепт сохраняет цвет и ID.
+- **Кнопка выхода с таймером (5 секунд)**: при нажатии пищит электромагнит, отсчитывает секунды (`tick`), после чего дверь закрывается со звуком защёлки (`lock`). Если к двери привязана панель, отсчёт и закрытие идут через панель без двойных звуков.
+- **Хлебная руда (`bread_ore`, `deepslate_bread_ore`) и Блок хлеба (`bread_block`)**:
+  - Руда редко генерируется в Верхнем мире от `Y=-56` до `Y=48`, дропает `1–2` хлеба (работают Удача и Шёлковое касание) + опыт.
+  - Блок хлеба крафтится `3×3` из 9 хлебов (и разбирается обратно в 9 хлебов). Можно поставить как блок или **съесть** (удерживая ПКМ, глядя в воздух): естся в 3 раза дольше обычного хлеба (`4.8 с`), восстанавливает **20 сытости** (полную шкалу) и `1.2` насыщения.
+
+## Сборка
+1. Загрузите содержимое архива в GitHub-репозиторий с workflow сборки (или локально с установленным JDK 25 и Gradle):
+   ```bash
+   gradle build
+   ```
+2. Готовый `.jar` появится в `build/libs/intercom-2.0.0.jar`.

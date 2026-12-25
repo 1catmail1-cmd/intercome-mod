@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "intercom:block/bread_block_top",
+    "bottom": "intercom:block/bread_block_bottom",
+    "side": "intercom:block/bread_block_side"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "input": "intercom:keyfob",
+  "material": "intercom:blank_keyfob",
+  "add_material_count_to_result": true,
+  "result": {
+    "id": "intercom:keyfob"
+  }
+}

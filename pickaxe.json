@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "intercom:intercom_panel",
+    "intercom:exit_button",
+    "intercom:entrance_door",
+    "intercom:bread_ore",
+    "intercom:deepslate_bread_ore"
+  ]
+}
