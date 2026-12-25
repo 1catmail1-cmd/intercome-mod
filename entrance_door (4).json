@@ -1,6 +1,29 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "intercom:item/entrance_door"
-  }
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "intercom:entrance_door",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ],
+          "name": "intercom:entrance_door"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
 }

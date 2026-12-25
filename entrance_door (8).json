@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DDD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:iron_door"
+  },
+  "result": {
+    "id": "intercom:entrance_door",
+    "count": 1
+  }
+}

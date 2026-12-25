@@ -1,6 +1,14 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "intercom:block/exit_button"
-  }
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "intercom:exit_button"
+        }
+      ]
+    }
+  ]
 }

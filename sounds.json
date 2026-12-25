@@ -1,0 +1,72 @@
+{
+  "beep": {
+    "sounds": [
+      {
+        "name": "intercom:beep"
+      }
+    ]
+  },
+  "open": {
+    "sounds": [
+      {
+        "name": "intercom:open"
+      }
+    ]
+  },
+  "exit_btn": {
+    "sounds": [
+      {
+        "name": "intercom:exit_btn"
+      }
+    ]
+  },
+  "tick": {
+    "sounds": [
+      {
+        "name": "intercom:tick"
+      }
+    ]
+  },
+  "lock": {
+    "sounds": [
+      {
+        "name": "intercom:lock"
+      }
+    ]
+  },
+  "error": {
+    "sounds": [
+      {
+        "name": "intercom:error"
+      }
+    ]
+  },
+  "alarm": {
+    "sounds": [
+      {
+        "name": "intercom:alarm"
+      }
+    ]
+  },
+  "call": {
+    "sounds": [
+      {
+        "name": "intercom:call"
+      }
+    ]
+  },
+  "admin": {
+    "sounds": [
+      {
+        "name": "intercom:admin"
+      }
+    ]
+  },
+  "wipe": {
+    "sounds": [
+      {
+        "name": "intercom:wipe"
+      }
+    ]
+  }
+}
