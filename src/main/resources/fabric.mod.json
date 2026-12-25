@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "intercom",
+  "version": "1.0.0",
+  "name": "Intercom Mod",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.intercom.IntercomMod"],
+    "client": ["com.intercom.client.IntercomClient"]
+  },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4.1", "java": ">=25", "fabric-api": "*" }
+}

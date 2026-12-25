@@ -1,0 +1,11 @@
+{
+  "block.intercom.intercom_panel": "Intercom Panel",
+  "block.intercom.exit_button": "Exit Button",
+  "item.intercom.blank_keyfob": "Blank Keyfob",
+  "item.intercom.keyfob": "Programmed Keyfob",
+  "message.intercom.no_door": "Intercom parts can only be placed next to a door.",
+  "message.intercom.no_side": "Place it facing one side of the door, not edge-on.",
+  "message.intercom.has_panel": "This door already has an intercom panel.",
+  "message.intercom.inside_only": "The exit button must be on the inside of the door.",
+  "message.intercom.call": "Someone is calling on your intercom."
+}
