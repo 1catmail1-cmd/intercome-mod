@@ -2,9 +2,9 @@ name: Build Fabric Mod
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ main ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
@@ -15,27 +15,25 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Unpack intercom-mod-v3.0.0.zip
-        run: unzip -o intercom-mod-v3.0.0.zip
+      - name: Unpack mod sources
+        run: unzip -o intercom-mod-v3.0.0-mc26.4.1.zip
 
       - name: Set up Java 25
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
-          distribution: 'temurin'
-          java-version: '25'
+          distribution: temurin
+          java-version: 25
 
-      - name: Set up Gradle 9.8.0
+      - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.8.0'
+          gradle-version: 9.8.0
 
-      - name: Build mod
+      - name: Build with Gradle
         run: gradle build --no-daemon
 
-      - name: Upload built JAR
+      - name: Upload built jar
         uses: actions/upload-artifact@v4
         with:
-          name: intercom-3.0.0-mc26.4.1
-          path: |
-            build/libs/*.jar
-            !build/libs/*-sources.jar
+          name: intercom-mod-v3.0.0-mc26.4.1
+          path: build/libs/*.jar
