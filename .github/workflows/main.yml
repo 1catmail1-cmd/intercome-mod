@@ -2,7 +2,9 @@ name: Build Fabric Mod
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
   workflow_dispatch:
 
 jobs:
@@ -10,32 +12,30 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Set up JDK 25
+      - name: Unpack intercom-mod-v3.0.0.zip
+        run: unzip -o intercom-mod-v3.0.0.zip
+
+      - name: Set up Java 25
         uses: actions/setup-java@v4
         with:
-          java-version: '25'
           distribution: 'temurin'
+          java-version: '25'
 
-      - name: Setup Gradle
+      - name: Set up Gradle 9.8.0
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.8.0'
 
-      - name: Unpack v2 sources
-        run: |
-          rm -rf src
-          unzip -o intercom-mod-v2.zip
-          sed -i 's/net\.minecraft\.world\.level\.block\.SoundType/net.minecraft.world.level.block.sounds.BlockSoundSets/g; s/SoundType\./BlockSoundSets./g' src/main/java/com/intercom/ModContent.java
-          rm -rf src/main/resources/data/intercom/worldgen
-          sed -i '/BiomeModifications\.addFeature/,/);/d' src/main/java/com/intercom/IntercomMod.java
-
-      - name: Build with Gradle
-        run: gradle build
+      - name: Build mod
+        run: gradle build --no-daemon
 
       - name: Upload built JAR
         uses: actions/upload-artifact@v4
         with:
-          name: intercom-mod-jar
-          path: build/libs/*.jar
+          name: intercom-3.0.0-mc26.4.1
+          path: |
+            build/libs/*.jar
+            !build/libs/*-sources.jar
