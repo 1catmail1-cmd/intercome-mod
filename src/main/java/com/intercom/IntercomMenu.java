@@ -100,8 +100,7 @@ public class IntercomMenu extends AbstractContainerMenu {
             keySlot.setItem(0, fob);
         } else {
             blank.shrink(1);
-            if (!player.getInventory().add(fob)) player.spawnAtLocation(fob);
-        }
+            if (!player.getInventory().add(fob) && player.level() instanceof net.minecraft.server.level.ServerLevel sl) player.spawnAtLocation(sl, fob);
     }
 
     @Override
