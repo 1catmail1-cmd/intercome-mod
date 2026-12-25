@@ -28,6 +28,8 @@ jobs:
           rm -rf src
           unzip -o intercom-mod-v2.zip
           sed -i 's/net\.minecraft\.world\.level\.block\.SoundType/net.minecraft.world.level.block.sounds.BlockSoundSets/g; s/SoundType\./BlockSoundSets./g' src/main/java/com/intercom/ModContent.java
+          rm -rf src/main/resources/data/intercom/worldgen
+          sed -i '/BiomeModifications\.addFeature/,/);/d' src/main/java/com/intercom/IntercomMod.java
 
       - name: Build with Gradle
         run: gradle build
